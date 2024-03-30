@@ -1,3 +1,5 @@
-Welcome to the act wiki! - what does it summon to mind for you?
+Welcome to our open source contributions framework wiki for act! 
+
+- what does act summon to mind for you?
 
 
