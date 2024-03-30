@@ -1,3 +1,1 @@
-Welcome to the act wiki! - what does it summon to mind?
-
-
+Actions in Agents and Applied Category Theory
