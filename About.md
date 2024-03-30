@@ -1,1 +1,1 @@
-Actions in Agents and Applied Category Theory
+Actions in Agents and Applied Category Theory for modeling group social consensus
