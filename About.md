@@ -1,1 +1,1 @@
-Actions in Agents and Applied Category Theory for modeling group social consensus
+Actions in Agents and Applied Category Theory for situating a user to evaluate modeling choice matching with group social consensus intuition
