@@ -1,4 +1,2 @@
--tokenomics modeling 
--intent matching 
--co-Generative compositions
--predictive queries
+-tokenomics modeling *  -intent matching  *  -co-Generative compositions  *  -predictive queries
+
