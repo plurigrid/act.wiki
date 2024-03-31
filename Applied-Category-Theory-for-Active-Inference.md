@@ -1,5 +1,5 @@
 - KL div, model term rewriting . Minimizing surprise
-CD-categories, or cartesian differential categories, are a framework for modeling differentiation in a categorical setting. They allow us to abstract the notion of derivative and perform computations similar to those in differential calculus, but in a more general context.
+* CD-categories, or cartesian differential categories, are a framework for modeling differentiation in a categorical setting. They allow us to abstract the notion of derivative and perform computations similar to those in differential calculus, but in a more general context.
 
 To compute with CD-categories, we first need to understand the basic structure and properties of a CD-category. A CD-category is a category C equipped with three additional pieces of data:
 
