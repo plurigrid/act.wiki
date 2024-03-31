@@ -1,5 +1,7 @@
 Actions in Agents and Applied Category Theory for situating a user to evaluate modeling choice matching with group social consensus intuition
 
+via Jank/Clojure 
+
 a.k.a generate and compose vibes / measure synergistic information
 
 https://en.wikipedia.org/wiki/Adams_spectral_sequence
