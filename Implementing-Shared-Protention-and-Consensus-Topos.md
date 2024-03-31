@@ -25,7 +25,7 @@ The commutative diagram below, as a theoretical conception within CCCs, illustra
     A x A ------------> B x B            (commutes)
                 g
 ```
-After a function \( f \) is recognized as a constant feed, due to the idempotent nature of the Cartesian product and the definition of \( D[f] \), we see:
+After a function \( f \) is recognized as a constant feed, due to the idempotent nature of the Cartesian product and the definition of \ D[f] \, we see:
 
 
 (wiki replace)
