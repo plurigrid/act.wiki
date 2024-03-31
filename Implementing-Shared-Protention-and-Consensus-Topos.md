@@ -27,12 +27,8 @@ The commutative diagram below, as a theoretical conception within CCCs, illustra
 ```
 After a function \( f \) is recognized as a constant feed, due to the idempotent nature of the Cartesian product and the definition of \( D[f] \), we see:
 
-$$
-f = f \circ \text{id}_A = \text{id}_B \circ f 
-$$
-$$
-D[f] = \text{id}_{B \times B} \circ D[f] = D[f] = g \circ \Delta_{A}
-$$
+
+(wiki replace)
 
 Hence, the diagram does indeed commute as required, with \( g \) performing the computation only once. Thus this approach instantiates efficient compilations, enhances the performance of rendering computations like generating circuit graphs, and most importantly reduces the energy of the entire computational framework through early determinations of constant behaviours [[1]](https://poe.com/citation?message_id=130432228609&citation=1)[[5]](https://poe.com/citation?message_id=130432228609&citation=5).
 
