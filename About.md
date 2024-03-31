@@ -11,4 +11,6 @@ https://arxiv.org/pdf/1910.03656.pdf
 
 http://davidjaz.com/Papers/DynamicalBook.pdf
 
+https://www.brunogavranovic.com/papers.html
+
 https://math.stackexchange.com/questions/3259966/natural-extensions-of-the-p-adic-norm-to-higher-dimensions?rq=1
