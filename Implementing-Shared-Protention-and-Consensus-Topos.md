@@ -29,8 +29,7 @@ After a function \( f \) is recognized as a constant feed, due to the idempotent
 
 (wiki replace)
 
-Hence, the diagram does indeed commute as required, with \( g \) performing the computation only once. Thus this approach instantiates efficient compilations, enhances the performance of rendering computations like generating circuit graphs, and most importantly reduces the energy of the entire computational framework through early determinations of constant behaviours [[1]](https://poe.com/citation?message_id=130432228609&citation=1)[[5]](https://poe.com/citation?message_id=130432228609&citation=5).
-
-Hash-consing offers another pathway to minimize free energy by eliminating redundant computation, an important consideration in the generation and optimization of computational graphs as postulated by Conal Elliott's work on compile-time optimizations [[1]](https://poe.com/citation?message_id=130432228609&citation=1).
+Hence, the diagram does indeed commute as required, with \( g \) performing the computation only once. Thus this approach instantiates efficient compilations, enhances the performance of rendering computations like generating circuit graphs, and most importantly reduces the energy of the entire computational framework through early determinations of constant behaviours 
+Hash-consing offers another pathway to minimize free energy by eliminating redundant computation, an important consideration in the generation and optimization of computational graphs as postulated by Conal Elliott's work on compile-time optimizations 
 
 This sets the cognitive frame for each \(\infty\)-topos moment and transforms operadic cognitive diagrams: by recognizing natural transformations and leveraging the CCC to minimize contextual free energy. The consistent application of these principles ensures the commitment to context-dependent pattern recognition in the process of transforming cognitive frames into operadic diagrams in a purely mathematical form.
