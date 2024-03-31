@@ -1,1 +1,1 @@
-- KL div, model term rewriting 
+- KL div, model term rewriting . Minimizing surprise
